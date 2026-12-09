@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЕГЭ Информатика — FizQuest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="FizQuest">
+      <span class="brand-mark">FQ</span>
+      <span>FizQuest</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="active" href="#">Задачи</a>
+      <a href="#">Теория</a>
+      <a href="#">Прогресс</a>
+    </nav>
+    <button class="profile" type="button" aria-label="Профиль">Ученик</button>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="subject-card">
+        <span class="subject-icon">&lt;/&gt;</span>
+        <div>
+          <b>Информатика</b>
+          <small>ЕГЭ 2026</small>
+        </div>
+      </div>
+
+      <label class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Поиск задачи" />
+      </label>
+
+      <nav class="topics" id="topicList" aria-label="Темы задач">
+        <button class="topic active" data-topic="all"><span>Все задачи</span><b>27</b></button>
+        <button class="topic" data-topic="coding"><span>Кодирование</span><b>3</b></button>
+        <button class="topic" data-topic="systems"><span>Системы счисления</span><b>4</b></button>
+        <button class="topic" data-topic="logic"><span>Логика</span><b>5</b></button>
+        <button class="topic" data-topic="tables"><span>Таблицы и базы</span><b>3</b></button>
+        <button class="topic" data-topic="algorithms"><span>Алгоритмы</span><b>4</b></button>
+        <button class="topic" data-topic="excel"><span>Табличные данные</span><b>3</b></button>
+        <button class="topic" data-topic="programming"><span>Программирование</span><b>5</b></button>
+      </nav>
+    </aside>
+
+    <section class="content">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">Информатика · ЕГЭ</p>
+          <h1>Список задач</h1>
+        </div>
+        <button class="filter-button" type="button">Фильтры <span>⌄</span></button>
+      </div>
+
+      <div class="stats">
+        <div><span>Решено</span><strong>12</strong></div>
+        <div><span>В процессе</span><strong>5</strong></div>
+        <div><span>Средний балл</span><strong>82%</strong></div>
+      </div>
+
+      <div class="task-list" id="taskList">
+        <article class="task-card" data-topic="coding" data-title="кодирование количества фрагментов">
+          <div class="task-number">№ 1</div>
+          <div class="task-info">
+            <div class="tags"><span>Лёгкая</span><span>Кодирование</span></div>
+            <h2>Определение количества звуковых фрагментов</h2>
+            <p>Найти объём памяти, необходимый для хранения цифрового аудиофрагмента.</p>
+          </div>
+          <div class="task-status done"><span>✓</span> Решено</div>
+        </article>
+
+        <article class="task-card" data-topic="systems" data-title="системы счисления переводы">
+          <div class="task-number">№ 2</div>
+          <div class="task-info">
+            <div class="tags"><span>Средняя</span><span>Системы счисления</span></div>
+            <h2>Перевод чисел между системами счисления</h2>
+            <p>Выполнить вычисления и определить значение числового выражения.</p>
+          </div>
+          <div class="task-status"><span>→</span> К решению</div>
+        </article>
+
+        <article class="task-card" data-topic="logic" data-title="логика заполнение таблиц">
+          <div class="task-number">№ 3</div>
+          <div class="task-info">
+            <div class="tags"><span>Средняя</span><span>Логика</span></div>
+            <h2>Анализ логических выражений</h2>
+            <p>Заполнить таблицу истинности и определить неизвестные значения.</p>
+          </div>
+          <div class="task-status done"><span>✓</span> Решено</div>
+        </article>
+
+        <article class="task-card" data-topic="algorithms" data-title="алгоритмы исполнители блок-схемы">
+          <div class="task-number">№ 4</div>
+          <div class="task-info">
+            <div class="tags"><span>Сложная</span><span>Алгоритмы</span></div>
+            <h2>Исполнители и блок-схемы</h2>
+            <p>Определить результат выполнения алгоритма для заданных исходных данных.</p>
+          </div>
+          <div class="task-status"><span>→</span> К решению</div>
+        </article>
+      </div>
+
+      <button class="load-more" type="button" id="loadMore">Показать ещё задачи</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
